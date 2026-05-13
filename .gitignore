@@ -1,0 +1,30 @@
+# Sensitive credentials
+data/api_id.txt
+data/api_hash.txt
+data/phone.txt
+data/*.session
+
+# Output files (not source)
+data/collected_links.csv
+data/*.epub
+data/epub_errors.txt
+data/errors.txt
+
+# UI settings (may contain credentials)
+tg_book_builder_ui_settings.json
+
+# Python
+codebase/.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# .NET build output
+bin/
+obj/
+output/
+
+# IDE
+.idea/
+.vs/
+*.user
